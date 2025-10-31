@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+/* small utility for empty state center */
+.empty-center {
+  @apply flex items-center justify-center h-40 text-gray-500;
+}
+
